@@ -51,8 +51,10 @@ instance/
 *.sqlite3
 *.db
 
-# Python / Pytest / Coverage
+# Python / Pytest / Coverage / Linters
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .coverage
 htmlcov/
 
@@ -72,8 +74,11 @@ frontend/dist/
 frontend/dist-ssr/
 .vite/
 frontend/.vite/
+.eslintcache
+*.tsbuildinfo
 
 # NPM / Yarn / PNPM logs
+logs/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
@@ -85,16 +90,61 @@ lerna-debug.log*
 # ==========================================
 .ipynb_checkpoints/
 */.ipynb_checkpoints/
+.jupyter/
+.ipython/
 
-# Dataset files (large or local test files)
+# Dataset files, generated plots & serialized models
 test.csv
 sample_submission.csv
+DataSet/cleaned_data.csv
+Model/feature_importance.png
 *.pkl
+*.joblib
+*.ubj
+*.onnx
+*.h5
+*.pt
+*.pth
 
 # ==========================================
-# Logs
+# Research Paper, Drafts & LaTeX Files
+# ==========================================
+# Documents, LaTeX sources & draft notes
+*.pdf
+*.docx
+*.tex
+Research_paper_*.txt
+Festive_Demand_Forecast_AI_Research_Paper.md
+
+# LaTeX auxiliary & build files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.dvi
+*.fdb_latexmk
+*.fls
+*.idx
+*.ilg
+*.ind
+*.lof
+*.lot
+*.nav
+*.out
+*.ps
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+*.xdv
+
+# ==========================================
+# Logs & Temp Files
 # ==========================================
 *.log
+*.tmp
+*.bak
 
 # ==========================================
 # IDE & Operating System
